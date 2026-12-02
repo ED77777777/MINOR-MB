@@ -1,0 +1,11 @@
+MINOR MUSIC BUSINESS | PUBLICACIÓN DE PRUEBA
+
+1. Entra a https://app.netlify.com/drop e inicia sesión si se requiere.
+2. Sube el ZIP o descomprímelo y arrastra la carpeta con index.html en la raíz.
+3. Abre la URL generada y prueba el menú, las rutas y el calendario.
+
+FORMULARIO: cuando esté autorizado y publicado en Microsoft Forms, edita config.js y pega la URL HTTPS de recopilación de respuestas entre comillas. Vuelve a desplegar la carpeta completa. El sitio no recibe ni almacena datos del estudiante por sí mismo.
+
+Esta versión de prueba conserva las advertencias de validación institucional. Noindex evita la indexación habitual, pero no impide acceso público. No incluyas datos personales. Para publicar oficialmente, valida contenidos y permisos; si procede, elimina noindex de index.html y _headers.
+
+No se necesita npm, compilación, base de datos ni servicios externos. Los títulos de la portada están integrados en la imagen; el texto web usa Montserrat / Open Sans si están disponibles en el dispositivo, con respaldo Arial.
